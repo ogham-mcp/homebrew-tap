@@ -1,6 +1,6 @@
 cask "macalla" do
-  version "0.2.5"
-  sha256 "b0f21044c98ec9905fa9ef60af031ee189be542ef4f64a215bd4ee0fcaca213d"
+  version "0.2.6"
+  sha256 "570e82d05a6d75fbae4a0e87d639e1a1237e9f25df42d250378f3108bb448ce2"
 
   url "https://github.com/ogham-mcp/macalla/releases/download/v#{version}/Macalla_#{version}_aarch64.dmg"
   name "Macalla"
